@@ -1,0 +1,23 @@
+{
+  "mcp": {
+    "servers": {
+      "mcp-mermaid": {
+        "type": "local",
+        "command": ["npx", "-y", "mcp-mermaid"]
+      },
+      "obsidian-rest": {
+        "type": "local",
+        "command": ["npx", "-y", "with-context-mcp"],
+        "environment": {
+          "OBSIDIAN_API_KEY": "{env:OBSIDIAN_API_KEY}",
+          "OBSIDIAN_API_URL": "https://127.0.0.1:27124",
+          "OBSIDIAN_VAULT": "Системный анализ стажировка"
+        }
+      },
+      "plantuml-mcp": {
+        "type": "local",
+        "command": ["npx", "-y", "plantuml-mcp"]
+      }
+    }
+  }
+}
