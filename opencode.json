@@ -16,7 +16,7 @@
       },
       "plantuml-mcp": {
         "type": "local",
-        "command": ["npx", "-y", "plantuml-mcp"]
+        "command": ["npx", "-y", "@plantuml/mcp-js"]
       }
     }
   }
