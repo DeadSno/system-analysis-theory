@@ -27,7 +27,7 @@
         "command": [
           "C:\\Users\\TshK\\.dsh\\uv\\bin\\mcp-server-duckdb.exe",
           "--db-path",
-          "C:\\analytics\\aston-system-analyst-portfolio\\data\\analytics.duckdb"
+          "C:\\analytics\\system-analysis-theory\\data\\analytics.duckdb"
         ]
       },
       "git": {
@@ -35,7 +35,7 @@
         "command": [
           "C:\\Users\\TshK\\.dsh\\uv\\bin\\mcp-server-git.exe",
           "--repository",
-          "C:\\analytics\\aston-system-analyst-portfolio"
+          "C:\\analytics\\system-analysis-theory"
         ]
       },
       "search": {

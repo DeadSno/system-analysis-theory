@@ -8,7 +8,7 @@
 | Дата | 2026-12-02 |
 | Интервью | 7–8 декабря 2026 |
 | Позиция | Системный аналитик (Junior / Middle) |
-| Источники | knowledge/Тема 1–15; zooticket/docs (analyst-role, glossary, project-lifecycle, ф-requirements, non-f-requirements, elicitation-methods) |
+| Источники | knowledge/Тема 1–15; zooticket/docs репозитория портфолио (analyst-role, glossary, project-lifecycle, ф-requirements, non-f-requirements, elicitation-methods) |
 | Формат | Markdown для Obsidian (внутренние ссылки `[[...]]`, выносы `> [!info]` / `> [!warning]` / `> [!tip]`) |
 
 > [!info] Как пользоваться этим файлом
@@ -1634,7 +1634,7 @@ DAU — активные пользователи в день. MAU — в мес
 > - [ ] Выберу 3–4 вопроса интервьюеру из списка в Приложении.
 
 ---
-*Файл подготовлен на основе конспектов репозитория (`knowledge/Тема 1–15`) и документации проекта ZooTicket (`zooticket/docs`). Источники приведены в шапке.*
+*Файл подготовлен на основе конспектов репозитория (`knowledge/Тема 1–15`) и документации проекта ZooTicket в репозитории портфолио (`zooticket/docs`). Источники приведены в шапке.*
 
 ---
 

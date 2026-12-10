@@ -4,7 +4,7 @@ description: Аудит документации на иноязычные сл�
 license: MIT
 version: v1.0-aston
 updated: 2026-12-02
-project: aston-system-analyst-portfolio
+project: system-analysis-theory
 ---
 
 # Аудит иностранных терминов (Aston)
