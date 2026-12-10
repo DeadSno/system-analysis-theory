@@ -141,4 +141,3 @@ print("empty:", empty); print("problems:", bad)
 ## 12. Связанные репозитории
 
 - [aston-sa-portfolio](https://github.com/DeadSno/aston-sa-portfolio) — практика ZooTicket, документация и прототип.
-- [interwiew-copilot](https://github.com/DeadSno/interwiew-copilot) — инструмент подсказок на созвоне.

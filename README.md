@@ -59,7 +59,6 @@
 |---|---|
 | [system-analysis-theory](https://github.com/DeadSno/system-analysis-theory) | теория и подготовка |
 | [aston-sa-portfolio](https://github.com/DeadSno/aston-sa-portfolio) | практика: ZooTicket |
-| [interwiew-copilot](https://github.com/DeadSno/interwiew-copilot) | инструмент подсказок на созвоне |
 
 ## Автор
 
