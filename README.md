@@ -5,7 +5,7 @@
 вопросы для подготовки к тесту и техническому интервью.
 
 Практика (сквозной кейс ZooTicket) вынесена в отдельный репозиторий
-[aston-sa-portfolio](https://github.com/DeadSno/aston-sa-portfolio).
+[ZooTicket практика](https://github.com/DeadSno/aston-sa-portfolio).
 
 ## Быстрый старт
 
@@ -53,12 +53,12 @@
 └── .obsidian/                     # настройки Obsidian-vault
 ```
 
-## Как связаны три репозитория
+## Как связаны репозитории
 
 | Репозиторий | Роль |
 |---|---|
 | [system-analysis-theory](https://github.com/DeadSno/system-analysis-theory) | теория и подготовка |
-| [aston-sa-portfolio](https://github.com/DeadSno/aston-sa-portfolio) | практика: ZooTicket |
+| [ZooTicket практика](https://github.com/DeadSno/aston-sa-portfolio) | практика: сквозной кейс ZooTicket |
 
 ## Автор
 
