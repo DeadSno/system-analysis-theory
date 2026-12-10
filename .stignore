@@ -4,6 +4,9 @@
 .git
 .stversions
 
+// Локальная конфигурация инструментов: машинные пути у каждого устройства свои
+opencode.json
+
 // Obsidian: рабочее пространство, кэш и данные плагинов — у каждого устройства свои
 .obsidian/workspace.json
 .obsidian/workspace-mobile.json

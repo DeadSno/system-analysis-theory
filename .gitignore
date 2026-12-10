@@ -162,6 +162,9 @@ vite.config.ts.timestamp-*
 # Симлинк-ярлык OpenCode на общий каталог навыков .agents/skills
 .opencode/
 
+# Локальная конфигурация OpenCode: машинные пути, в публичный репозиторий не попадает
+opencode.json
+
 # Артефакты проверки прототипа через Playwright
 .playwright-mcp/
 prototype-check.png
