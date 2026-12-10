@@ -1,0 +1,28 @@
+// Локальное состояние устройств.
+// .git не синхронизируется: git-репозиторий живёт только на ПК.
+// Префикс (?d) здесь нельзя использовать — с ним Syncthing удалил бы .git на ПК.
+.git
+.stversions
+
+// Obsidian: рабочее пространство, кэш и данные плагинов — у каждого устройства свои
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.obsidian/plugins/*/data.json
+.obsidian/*sync-conflict*
+.trash
+
+// Состояние сторонних агентов (Claudian): сессии и дампы исполнений не синхронизируются
+.claudian
+
+// Локальные базы и кэши инструментов
+data/*.duckdb
+data/*.duckdb-wal
+__pycache__
+*.pyc
+
+// Служебные файлы ОС и временные файлы
+desktop.ini
+Thumbs.db
+.DS_Store
+*.tmp
